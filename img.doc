@@ -1,0 +1,15 @@
+<head> 
+    <title>HTML Images with Links</title> 
+</head> 
+<body> 
+     <h1>Profile Images</h1> 
+     <!-- My Profile Image --> 
+     <a href="https://myprofile.com" target="_blank"> 
+          <img src="my_image.jpg" alt="My Image" width="150" height="150"> 
+     </a> 
+     <!-- Friend's Profile Image --> 
+     <a href="https://myfriendsprofile.com" target="_blank"> 
+       <img src="friend_image.jpg" alt="Friend's Image" width="150" height="150"> 
+     </a> 
+</body> 
+</html>
